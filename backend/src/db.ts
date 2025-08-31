@@ -4,7 +4,7 @@ import mysql from 'mysql2/promise';
 export const db = mysql.createPool({
   host: 'localhost',
   user: 'root',
-  password: '0410',
+  password: 'password',
   database: 'hotelbooking',
   // Enable automatic conversion of MySQL date/time types to JS Date objects
   dateStrings: false,
@@ -12,12 +12,3 @@ export const db = mysql.createPool({
   typeCast: true
 });
 
-// Log connection status
-db.getConnection()
-  .then(connection => {
-    console.log('Connected to MySQL database');
-    connection.release();
-  })
-  .catch(err => {
-    console.error('Error connecting to database:', err);
-  });

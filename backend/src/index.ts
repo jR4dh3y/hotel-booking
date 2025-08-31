@@ -7,7 +7,7 @@ import bookingRoutes from './routes/bookings';
 import authRoutes from './routes/auth';
 import paymentRoutes from './routes/payments';
 
-const app = express();
+export const app = express();
 app.use(cors());
 app.use(express.json());
 
